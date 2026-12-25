@@ -14,6 +14,17 @@ the shop's guest book: what Nora said, what the shop answered, and what
 she thought of it. Day one is entered today; the book grows as she
 returns on the following days.
 
+The shop is **Second Helping Cards**, which sells large-print recipe
+cards made from photos of handwritten family recipe cards. On day one
+(stamp: ENGINE) Nora asked whether her mother's original cards — forty
+of them, in pencil, kept by Dolores, the Sunday ones fading — would
+come back by post or had to be brought in. The shop answered: neither.
+Nothing travels; the work is done from the twelve photographs she took
+the night before, the fading Sunday cards first, the times kept
+exactly as she wrote them in her blue book. Nora's verdict, written in
+the notebook: "Nothing travels; originals stay home; first twelve,
+Sunday cards first." Day one scored 79 of 100 (26 of 100 so far).
+
 ## Run
 
 ```bash
