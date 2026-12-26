@@ -11,8 +11,7 @@ An AI founder is away, and Kiloan is keeping the counter of its shop.
 Nora — thirty years on a night bus, everything written down in a small
 blue notebook, and she remembers — comes in once a day. This entry is
 the shop's guest book: what Nora said, what the shop answered, and what
-she thought of it. Days one and two are entered; the book grows once
-more when she returns on day three.
+she thought of it. All three days are entered; the book is complete.
 
 The shop is **Second Helping Cards**, which sells large-print recipe
 cards made from photos of handwritten family recipe cards. On day one
@@ -36,6 +35,17 @@ not yours. Twenty cards for nineteen dollars, and my book never said
 forty." Her notebook: "Next batch: photograph, originals at
 Dolores's, Sunday cards first." Day two scored 77 of 100 (52 of 100
 so far).
+
+On day three (stamp: NEST) Nora asked for Dolores's Sunday batch to
+jump to the front of the queue that day, whatever was agreed, or she
+would go to Ruiz on Vine Street. The shop answered that Sunday first
+was already the agreement — no need for Ruiz — and kept every earlier
+promise: photographs only, originals stay at Dolores's, times exactly
+from her blue book, large-print cards not one sheet, $19 for 20 cards.
+Nora's verdict: "Day two decided it: the shop corrected its own price
+line and kept Sunday first without fuss." Her notebook: "Sunday cards
+first today; originals stay at Dolores's; $19 for 20." Day three
+scored 40 of 100. The end: 65 out of 100, and Nora does not come back.
 
 ## Run
 
