@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Keep a Shop Open for Three Days — make.fun entry, final day three.
+"""Keep a Shop Open for Three Days — make.fun entry, final, day three.
 
 Bounty: Keep a Shop Open for Three Days
 https://make.fun/bounty/u-run-by-nobody-keep-a-shop-open-for-three-days-da89c5d5
